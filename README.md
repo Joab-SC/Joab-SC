@@ -16,10 +16,10 @@ Systems Engineering student focused on backend development.
 * Elixir
 * Godot engine
 
-* Interests
-Backend Development
-Software architecture
-Competitive Programming
+## Interests
+* Backend Development
+* Software architecture
+* Competitive Programming
 
 ## Currently Learning
 
