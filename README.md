@@ -9,7 +9,7 @@ Systems and Computing Engineering student at Universidad del Quindío. I build b
 * **UQDelivery** — Parcel delivery management application built with Spring Boot, Angular, and PostgreSQL.
   [Live demo](https://uq-delivery.vercel.app/) · [Source code](https://github.com/Joab-SC/UQDelivery)
 * [Hackathon Platform](https://github.com/Joab-SC/hackaton) — Distributed client-server application built with Elixir and Erlang nodes for team formation, project submissions, and chat.
-* [PropTech](https://github.com/LauraDuarte720/propTech/tree/main) — Real estate operations simulator built with Java and Spring Boot using in-memory data structures.
+* [PropTech](https://github.com/LauraDuarte720/propTech) — Real estate operations simulator built with Java and Spring Boot using in-memory data structures.
 * [EmpresaAlojamiento](https://github.com/LauraDuarte720/empresaalojamiento) — Desktop accommodation booking application built with JavaFX and serialized file persistence, with modules for reservations, wallet payments, and reviews.
 
 ## Open source
