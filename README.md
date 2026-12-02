@@ -10,37 +10,45 @@ I'm open to junior backend roles and internships. I'm available full-time during
 
 ### Skyline · Flight booking platform
 
-Laura Duarte and I built a flight booking platform with Java 21, Spring Boot, and Angular. Travelers can search for direct and connecting flights, select seats and baggage, and complete a simulated checkout. Airline staff manage aircraft, schedules, and services. The backend uses ports and adapters to organize booking rules, persistence, and external integrations.
+Laura Duarte and I built Skyline, a flight booking platform where travelers can search for direct and connecting flights, reserve seats, and complete a simulated checkout. We built the backend with Java 21 and Spring Boot using hexagonal architecture, and the frontend with Angular.
 
-[Backend](https://github.com/Joab-SC/skyline) · [Frontend](https://github.com/LauraDuarte720/skyline-web) · [Live demo](https://skyline-web-nu.vercel.app/)
+[Live demo](https://skyline-web-nu.vercel.app/) · [Payment workflow](https://github.com/Joab-SC/skyline/blob/main/docs/use-cases/pay-booking.md) · [Backend and team contributions](https://github.com/Joab-SC/skyline#team-contributions)
 
 ### Apache Fineract · Open-source contributions
 
-I submitted two pull requests to move client validation out of domain entities. I added tests for the order in which the API reports errors and for stopping processing when validation fails.
+**Overview**  
+I submitted two pull requests to move client validation out of domain entities while preserving the error codes, messages, and validation order that existing API clients rely on.
+
+**My contribution**  
+In the first PR, I moved the checks for creating a `ClientNonPerson` into a dedicated validator and added tests for requests that break more than one rule. In the second, I extended the refactor to client names, dates, and activation, with tests that verify which error the caller receives and that processing stops when validation fails.
 
 [PR #7064 · ClientNonPerson validation](https://github.com/apache/fineract/pull/7064) · [PR #7118 · Client validation](https://github.com/apache/fineract/pull/7118)
 
-### PropTech · Real estate simulator
+### PropTech · Real estate operations simulator
 
-Laura and I built a Java and Spring Boot application that covers listings, visits, sales, and rentals. We used custom in-memory data structures to support property recommendations and analyze how client interests vary across locations.
+Laura Duarte and I built a Java and Spring Boot application that follows a property from listing and visits through sale or rental. We used custom in-memory data structures and graph analysis to recommend properties, identify potential clients for agents, and track shifts in interest across geographic areas.
 
-[Source code](https://github.com/LauraDuarte720/propTech) · [Recommendation walkthrough](https://github.com/LauraDuarte720/propTech#follow-a-recommendation-through-the-code)
+[Source code and team contributions](https://github.com/LauraDuarte720/propTech#team-contributions) · [Follow a recommendation through the code](https://github.com/LauraDuarte720/propTech#follow-a-recommendation-through-the-code)
 
 ### UQDelivery · Urban parcel delivery
 
-UQDelivery is a team project built with Spring Boot, Angular, and PostgreSQL. Senders get a quote and request a shipment, couriers handle deliveries, and administrators manage rates. My changes are documented in the pull requests I submitted.
+**Overview**  
+A team project built with Spring Boot, Angular, and PostgreSQL. Senders get a quote and create shipments, couriers handle deliveries, and administrators manage rates.
 
-[Live demo](https://uq-delivery.vercel.app/) · [Source code](https://github.com/Joab-SC/UQDelivery) · [My pull requests](https://github.com/Joab-SC/UQDelivery/pulls?q=is%3Apr+author%3AJoab-SC)
+**My contribution**  
+I helped design the pricing rule. We estimate road distance from city coordinates using the Haversine formula and an adjustable factor, then calculate the quote using distance, parcel weight, and a base fee. Each shipment keeps its quoted price when rates change. I also deployed the API on Render, the frontend on Vercel, and PostgreSQL on Neon.
+
+[Live demo](https://uq-delivery.vercel.app/) · [Source code](https://github.com/Joab-SC/UQDelivery) · [Relational data model](https://github.com/Joab-SC/UQDelivery/blob/main/docs/general/modelo-datos/diagrama-er.md)
 
 ### Hackathon Platform · Distributed Elixir application
 
-Laura and I built a command-line platform for team formation, project submissions, chat, and mentor feedback. The Elixir client and server run on separate Erlang nodes. This was my first project where I could follow a request from the client through the server to persistence and back.
+Laura Duarte and I built a command-line platform where hackathon participants form teams, submit project updates, exchange messages, and receive mentor feedback. We built the client and server in Elixir, running them on separate Erlang nodes. This was my first time working through what a server does: when a participant sends a chat message, the client forwards the request, and the server processes it and saves the message. Tracing that flow helped me understand how several clients share application state.
 
 [Source code and two-node setup](https://github.com/Joab-SC/hackaton)
 
 ### Book Your Stay · Accommodation booking
 
-Laura and I built a JavaFX desktop application for booking houses, apartments, and hotel rooms. It supports guest accounts, search, wallet checkout, reservations, invoicing, and reporting for property administrators. A separate branch uses MySQL for persistence.
+Laura Duarte and I built a JavaFX desktop application for booking houses, apartments, and individual hotel rooms in Colombia. We built room-level booking and PDF invoice delivery by email. A separate branch uses MySQL alongside the file-based demo.
 
 [Source code](https://github.com/LauraDuarte720/empresaalojamiento) · [MySQL implementation](https://github.com/LauraDuarte720/empresaalojamiento/tree/master-db)
 
