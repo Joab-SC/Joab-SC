@@ -1,4 +1,4 @@
-# Hi, I'm Joab Suárez
+# Hi, I'm Joab Suarez
 
 I'm a seventh-semester Systems and Computing Engineering student at Universidad del Quindío in Armenia, Colombia. I build backend applications with Java, Spring Boot, and SQL. I especially enjoy modeling business rules and deciding how an application should store and use its data.
 
