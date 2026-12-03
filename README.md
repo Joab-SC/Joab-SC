@@ -12,7 +12,7 @@ I'm open to junior backend roles and internships. I'm available full-time during
 
 Laura Duarte and I built Skyline, a flight booking platform where travelers can search for direct and connecting flights, reserve seats, and complete a simulated checkout. We built the backend with Java 21 and Spring Boot using hexagonal architecture, and the frontend with Angular.
 
-[Live demo](https://skyline-web-nu.vercel.app/) · [Payment workflow](https://github.com/Joab-SC/skyline/blob/main/docs/use-cases/pay-booking.md) · [Backend and team contributions](https://github.com/Joab-SC/skyline#team-contributions)
+[Live demo](https://skyline-web-nu.vercel.app/) · [Backend](https://github.com/Joab-SC/skyline) · [Frontend](https://github.com/LauraDuarte720/skyline-web) · [Payment workflow](https://github.com/Joab-SC/skyline/blob/main/docs/use-cases/pay-booking.md)
 
 ### Apache Fineract · Open-source contributions
 
@@ -28,7 +28,7 @@ In the first PR, I moved the checks for creating a `ClientNonPerson` into a dedi
 
 Laura Duarte and I built a Java and Spring Boot application that follows a property from listing and visits through sale or rental. We used custom in-memory data structures and graph analysis to recommend properties, identify potential clients for agents, and track shifts in interest across geographic areas.
 
-[Source code and team contributions](https://github.com/LauraDuarte720/propTech#team-contributions) · [Follow a recommendation through the code](https://github.com/LauraDuarte720/propTech#follow-a-recommendation-through-the-code)
+[Source code](https://github.com/LauraDuarte720/propTech) · [Follow a recommendation through the code](https://github.com/LauraDuarte720/propTech#follow-a-recommendation-through-the-code)
 
 ### UQDelivery · Urban parcel delivery
 
@@ -42,13 +42,13 @@ I helped design the pricing rule. We estimate road distance from city coordinate
 
 ### Hackathon Platform · Distributed Elixir application
 
-Laura Duarte and I built a command-line platform where hackathon participants form teams, submit project updates, exchange messages, and receive mentor feedback. We built the client and server in Elixir, running them on separate Erlang nodes. This was my first time working through what a server does: when a participant sends a chat message, the client forwards the request, and the server processes it and saves the message. Tracing that flow helped me understand how several clients share application state.
+Laura Duarte and I built a command-line platform where hackathon participants form teams, submit project updates, exchange messages, and receive mentor feedback. We built the client and server in Elixir, running them on separate Erlang nodes. This was my first client–server application. When a participant sends a chat message, the client forwards the request, and the server processes it and saves the message. Tracing that flow helped me understand how several clients share application state.
 
 [Source code and two-node setup](https://github.com/Joab-SC/hackaton)
 
 ### Book Your Stay · Accommodation booking
 
-Laura Duarte and I built a JavaFX desktop application for booking houses, apartments, and individual hotel rooms in Colombia. We built room-level booking and PDF invoice delivery by email. A separate branch uses MySQL alongside the file-based demo.
+Laura Duarte and I built a JavaFX desktop application for booking houses, apartments, and individual hotel rooms in Colombia. We built room-level booking and PDF invoice delivery by email. The demo uses file-based storage. A separate branch implements MySQL persistence.
 
 [Source code](https://github.com/LauraDuarte720/empresaalojamiento) · [MySQL implementation](https://github.com/LauraDuarte720/empresaalojamiento/tree/master-db)
 
